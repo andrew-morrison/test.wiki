@@ -2,4 +2,4 @@
 
 | Col 1 | Col 2 | Col 3 | 
 |---|---|---|
-| [Link to PDF](https://github.com/andrew-morrison/test/files/2473342/testpdf.pdf#nameddest=tei.origDate) |  |  | 
+| [Link to PDF](https://github.com/andrew-morrison/test/files/2473342/testpdf.pdf#nameddest=tei.origin) |  |  | 
