@@ -4,3 +4,4 @@
 |---|---|---|
 | [Link to PDF](https://github.com/andrew-morrison/test/files/2473342/testpdf.pdf#nameddest=tei.origin) |  | | 
 | <a name="testanchor"/>Something | Content | More content |
+| <a name="testanchor">Something else</a> | Content | More content |
